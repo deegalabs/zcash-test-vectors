@@ -148,7 +148,7 @@ Controls: the same clears of rcv and output.rseed on the full bundle (`control-f
 
 ## Where a v2 parse resolves fields (pczt 0.11.0)
 
-It does not. `Pczt::parse` (v2 branch, `src/lib.rs:752`) ends in `v2::Pczt::into_logical` and `validate()`, which checks balances only; an absent nullifier or rk gives `MissingRequiredField` (`src/orchard.rs:1136`, `:1139`). Resolution happens in `Bundle::resolve_fields` (`src/orchard.rs:2298`, called from `src/lib.rs:811`), in the role-level parse `into_parsed_inner` (`src/orchard.rs:2385`), and in the v3 encoder (`src/orchard/v3.rs:30`).
+It does not. `Pczt::parse` (v2 branch, `src/lib.rs:752`) ends in `v2::Pczt::into_logical` and `validate()` (`src/validation.rs:142`), which checks the global flags, repeated outpoints, PQ transparent items outside v7 and Sapling witness positions, and no Orchard or Ironwood field; an absent nullifier or rk gives `MissingRequiredField` (`src/orchard.rs:1136`, `:1139`). Resolution happens in `Bundle::resolve_fields` (`src/orchard.rs:2298`, which `Pczt::resolve_fields` at `src/lib.rs:811` calls), in the role-level parse `into_parsed_inner` (`src/orchard.rs:2385`), and in the v3 encoder (`src/orchard/v3.rs:30`).
 
 ## pczt 0.8.0
 
