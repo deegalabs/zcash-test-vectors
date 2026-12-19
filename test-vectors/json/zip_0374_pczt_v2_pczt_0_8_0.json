@@ -1,0 +1,1233 @@
+{
+  "checker": "v1592-check080, pczt =0.8.0",
+  "results": [
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "orchard/full-encrypted",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "orchard/cv_net-none",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "orchard/cmx-none",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "orchard/memo-plaintext-empty",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "orchard/memo-plaintext-512",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "orchard/mixed-compact-and-full",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "orchard/compact_resolvable_fields",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "orchard/nullifier-tag-00",
+      "pczt_0_11_0": {
+        "decode": "Err(MissingRequiredField(\"orchard.actions[].spend.nullifier\"))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(MissingRequiredField(\"orchard.actions[].spend.nullifier\"))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "orchard/nullifier-tag-00-in-place",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "orchard/rk-tag-00",
+      "pczt_0_11_0": {
+        "decode": "Err(MissingRequiredField(\"orchard.actions[].spend.rk\"))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(MissingRequiredField(\"orchard.actions[].spend.rk\"))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "orchard/option-tag-02",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "orchard/enc_ciphertext-discriminant-2",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "orchard/memo-plaintext-len-513",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "orchard/memo-plaintext-trailing-00",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-role-level",
+      "name": "orchard/role-level-epk-mismatch",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidEncCiphertext)"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidEncCiphertext)",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "control",
+      "name": "orchard/control-epk-flip-on-encrypted",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "control",
+      "name": "orchard/control-memo-content-changed",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "ironwood/full-encrypted",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "ironwood/cv_net-none",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "ironwood/cmx-none",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "ironwood/memo-plaintext-empty",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "ironwood/memo-plaintext-512",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "ironwood/mixed-compact-and-full",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "ironwood/compact_resolvable_fields",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "ironwood/nullifier-tag-00",
+      "pczt_0_11_0": {
+        "decode": "Err(MissingRequiredField(\"orchard.actions[].spend.nullifier\"))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(MissingRequiredField(\"orchard.actions[].spend.nullifier\"))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "ironwood/nullifier-tag-00-in-place",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "ironwood/rk-tag-00",
+      "pczt_0_11_0": {
+        "decode": "Err(MissingRequiredField(\"orchard.actions[].spend.rk\"))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(MissingRequiredField(\"orchard.actions[].spend.rk\"))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "ironwood/option-tag-02",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "ironwood/enc_ciphertext-discriminant-2",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "ironwood/memo-plaintext-len-513",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "ironwood/memo-plaintext-trailing-00",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-role-level",
+      "name": "ironwood/role-level-epk-mismatch",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidEncCiphertext)"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidEncCiphertext)",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "control",
+      "name": "ironwood/control-epk-flip-on-encrypted",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "control",
+      "name": "ironwood/control-memo-content-changed",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "orchard/memo-plaintext-f6",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "orchard/memo-plaintext-text",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "orchard/memo-base-full-encrypted",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "ironwood/memo-plaintext-f6",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "ironwood/memo-plaintext-text",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "positive",
+      "name": "ironwood/memo-base-full-encrypted",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "orchard/option-tag-02-nullifier",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "orchard/option-tag-02-rk",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "orchard/option-tag-02-cmx",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "orchard/enc_ciphertext-discriminant-03",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "orchard/enc_ciphertext-discriminant-7f",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "orchard/enc_ciphertext-discriminant-128-two-byte",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "observation",
+      "name": "orchard/enc_ciphertext-discriminant-0-non-canonical",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": false,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "observation",
+      "name": "orchard/encrypted-len-minus-1",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "observation",
+      "name": "orchard/encrypted-len-plus-1",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "observation",
+      "name": "orchard/memo-plaintext-discriminant-1-non-canonical",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": false,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-restore",
+      "name": "orchard/restore-fails-cv_net-none-no-rcv",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidValueCommitment)"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidValueCommitment)",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-restore",
+      "name": "orchard/restore-fails-cv_net-none-no-spend.value",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidValueCommitment)"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidValueCommitment)",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-restore",
+      "name": "orchard/restore-fails-cv_net-none-no-output.value",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidValueCommitment)"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidValueCommitment)",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-restore",
+      "name": "orchard/restore-fails-cmx-none-no-output.recipient",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidExtractedNoteCommitment)"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidExtractedNoteCommitment)",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-restore",
+      "name": "orchard/restore-fails-cmx-none-no-output.value",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidExtractedNoteCommitment)"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidExtractedNoteCommitment)",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-restore",
+      "name": "orchard/restore-fails-cmx-none-no-output.rseed",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidExtractedNoteCommitment)"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidExtractedNoteCommitment)",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-restore",
+      "name": "orchard/restore-fails-memo-plaintext-512-no-output.rseed",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidRandomSeed)"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidRandomSeed)",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "control",
+      "name": "orchard/control-full-no-rcv",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "control",
+      "name": "orchard/control-full-no-output.rseed",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "ironwood/option-tag-02-nullifier",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "ironwood/option-tag-02-rk",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "ironwood/option-tag-02-cmx",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(DeserializeBadOption))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "ironwood/enc_ciphertext-discriminant-03",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "ironwood/enc_ciphertext-discriminant-7f",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-decode",
+      "name": "ironwood/enc_ciphertext-discriminant-128-two-byte",
+      "pczt_0_11_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))",
+        "resolve_fields": null
+      },
+      "pczt_0_8_0": {
+        "decode": "Err(Invalid(SerdeDeCustom))"
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "observation",
+      "name": "ironwood/enc_ciphertext-discriminant-0-non-canonical",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": false,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "observation",
+      "name": "ironwood/encrypted-len-minus-1",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "observation",
+      "name": "ironwood/encrypted-len-plus-1",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "observation",
+      "name": "ironwood/memo-plaintext-discriminant-1-non-canonical",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": false,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-restore",
+      "name": "ironwood/restore-fails-cv_net-none-no-rcv",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidValueCommitment)"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidValueCommitment)",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-restore",
+      "name": "ironwood/restore-fails-cv_net-none-no-spend.value",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidValueCommitment)"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidValueCommitment)",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-restore",
+      "name": "ironwood/restore-fails-cv_net-none-no-output.value",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidValueCommitment)"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidValueCommitment)",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-restore",
+      "name": "ironwood/restore-fails-cmx-none-no-output.recipient",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidExtractedNoteCommitment)"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidExtractedNoteCommitment)",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-restore",
+      "name": "ironwood/restore-fails-cmx-none-no-output.value",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidExtractedNoteCommitment)"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidExtractedNoteCommitment)",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-restore",
+      "name": "ironwood/restore-fails-cmx-none-no-output.rseed",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidExtractedNoteCommitment)"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidExtractedNoteCommitment)",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "negative-restore",
+      "name": "ironwood/restore-fails-memo-plaintext-512-no-output.rseed",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidRandomSeed)"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Err(InvalidRandomSeed)",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "control",
+      "name": "ironwood/control-full-no-rcv",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "decode_agrees": true,
+      "kind": "control",
+      "name": "ironwood/control-full-no-output.rseed",
+      "pczt_0_11_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok"
+      },
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "name": "round-trip-v2/V5/NU6.2 orchard:compacted_hex",
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "name": "round-trip-v2/V6/NU6.3 ironwood:compacted_hex",
+      "pczt_0_8_0": {
+        "decode": "Ok",
+        "resolve_fields": "Ok",
+        "serialize": {
+          "equals_input": true,
+          "result": "Ok"
+        }
+      }
+    },
+    {
+      "name": "round-trip-v3/V7/NU8 ironwood:v3_hex",
+      "pczt_0_8_0": {
+        "decode": "Err(UnknownVersion(3))"
+      }
+    }
+  ],
+  "summary": {
+    "vectors_decode_agree": 78,
+    "vectors_decode_disagree": []
+  }
+}
